@@ -1,0 +1,5 @@
+{
+  "name": "Firebase Google Auth",
+  "description": "A clean and modern Google Authentication system built with React, Firebase, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
